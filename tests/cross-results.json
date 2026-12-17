@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "public_from_private": 3,
+    "Rust -> PHP": 66,
+    "Rust -> Rust": 66,
+    "PHP -> PHP": 66,
+    "PHP -> Rust": 66,
+    "fresh ephemeral key": 2,
+    "wrong private key": 2,
+    "tampered ciphertext/tag": 4,
+    "Rust rejects tampering": 4,
+    "invalid animal words": 2,
+    "invalid scalar": 3,
+    "invalid public key": 3,
+    "raw animal roundtrip": 20
+  },
+  "total": 307
+}

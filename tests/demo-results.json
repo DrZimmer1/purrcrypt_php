@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "GET demo": true,
+    "no-store and CSP": true,
+    "POST cat": true,
+    "escaped cat": true,
+    "POST dog": true,
+    "escaped dog": true,
+    "empty message": true,
+    "invalid dialect": true,
+    "oversized message": true,
+    "oversized UTF-8": true,
+    "array input": true,
+    "missing message": true,
+    "HTTP self-test": true
+  },
+  "total": 13,
+  "ok": true
+}

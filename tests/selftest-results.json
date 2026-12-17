@@ -1,0 +1,16 @@
+{
+    "php": "8.4.24",
+    "openssl": "OpenSSL 3.5.6 7 Apr 2026",
+    "tests": {
+        "environment": "PASS",
+        "known public key": "PASS",
+        "Rust -> PHP cat": "PASS",
+        "PHP roundtrip cat": "PASS",
+        "Rust -> PHP dog": "PASS",
+        "PHP roundtrip dog": "PASS",
+        "wrong key rejected": "PASS",
+        "tampered tag rejected": "PASS",
+        "decompression limit": "PASS"
+    },
+    "ok": true
+}

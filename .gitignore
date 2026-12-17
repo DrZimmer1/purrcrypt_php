@@ -1,0 +1,12 @@
+# Локальные файлы IDE, тестов и приложения
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.key
+*.pem
+*.env
+.env
+/vendor/
+
+/chat.config.php
